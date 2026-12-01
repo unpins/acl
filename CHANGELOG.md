@@ -17,7 +17,7 @@ in one self-contained binary, built natively for Linux.
 - `unpin install acl` creates all three commands; `unpin acl
   --unpin-program=getfacl file` runs one without installing anything.
 - The programs' manual pages and `acl.5` (the ACL text format the arguments
-  are written against) are embedded — `unpin man acl setfacl`. The 39
+  are written against) are embedded — `unpin man acl setfacl`. The
   section-3 pages for the libacl C API are not: this binary ships the
   programs, not a linkable library.
 - Translations resolve. gettext bakes the build's own prefix in as the
